@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MoneyMaker" format=3 uid="uid://4r0jc2j76pil"]
+
+[ext_resource type="Script" uid="uid://d0sv1255s7gdt" path="res://Scripts/MoneyMaker.cs" id="1_3keex"]
+[ext_resource type="Texture2D" uid="uid://d026r6r7wvpf8" path="res://gfx/pie.png" id="2_rcfdx"]
+
+[resource]
+script = ExtResource("1_3keex")
+name = "Pie"
+description = "A fresh pie from your new oven! It's pie flavored!"
+worth = 50
+price = 1500
+texture = ExtResource("2_rcfdx")
+UnlockAppliance = 1
+metadata/_custom_type_script = "uid://d0sv1255s7gdt"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MoneyMaker" format=3 uid="uid://bcx1p0usp1fom"]
+
+[ext_resource type="Script" uid="uid://d0sv1255s7gdt" path="res://Scripts/MoneyMaker.cs" id="1_1rb17"]
+[ext_resource type="Texture2D" uid="uid://bpwacmbkvp8yp" path="res://gfx/water.png" id="2_wsbb2"]
+
+[resource]
+script = ExtResource("1_1rb17")
+name = "Water"
+description = "Resell regular water at a high price with no benefit to consumers. You're a monster."
+worth = 500
+price = 100000
+texture = ExtResource("2_wsbb2")
+UnlockAppliance = 4
+metadata/_custom_type_script = "uid://d0sv1255s7gdt"

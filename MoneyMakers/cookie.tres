@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MoneyMaker" format=3 uid="uid://d11x5tw3ua2aa"]
+
+[ext_resource type="Script" uid="uid://d0sv1255s7gdt" path="res://Scripts/MoneyMaker.cs" id="1_3yaj2"]
+[ext_resource type="Texture2D" uid="uid://cs2umdvqp8nqd" path="res://gfx/cookie.png" id="2_1e1qa"]
+
+[resource]
+script = ExtResource("1_3yaj2")
+name = "Cookie"
+description = "A delicious chocolate chip cookie!"
+worth = 300
+price = 10000
+texture = ExtResource("2_1e1qa")
+UnlockAppliance = 3
+metadata/_custom_type_script = "uid://d0sv1255s7gdt"

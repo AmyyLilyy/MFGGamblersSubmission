@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://8ackmiudh6sr"]
+
+[ext_resource type="Shader" uid="uid://1cxo2w3030pi" path="res://Scenes/Vignette.gdshader" id="1_bm3j4"]
+
+[resource]
+shader = ExtResource("1_bm3j4")
+shader_parameter/radius = 0.79200003762
+shader_parameter/softness = 0.55600002641
+shader_parameter/intensity = 2.0
+shader_parameter/contrast = 2.2
+shader_parameter/vignette_color = Color(1, 1, 1, 1)

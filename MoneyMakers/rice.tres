@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MoneyMaker" format=3 uid="uid://c24c5ee1glq5p"]
+
+[ext_resource type="Script" uid="uid://d0sv1255s7gdt" path="res://Scripts/MoneyMaker.cs" id="1_smter"]
+[ext_resource type="Texture2D" uid="uid://ciettfowlxx0s" path="res://gfx/rice.png" id="2_cikss"]
+
+[resource]
+script = ExtResource("1_smter")
+name = "Rice"
+description = "A simple bowl of rice. Even a little can be filling."
+worth = 5
+price = 40
+texture = ExtResource("2_cikss")
+metadata/_custom_type_script = "uid://d0sv1255s7gdt"

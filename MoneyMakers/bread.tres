@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MoneyMaker" format=3 uid="uid://budl13j1u3f8t"]
+
+[ext_resource type="Script" uid="uid://d0sv1255s7gdt" path="res://Scripts/MoneyMaker.cs" id="1_dkg3q"]
+[ext_resource type="Texture2D" uid="uid://cfwc75w022l3k" path="res://gfx/bread.png" id="2_udqe3"]
+
+[resource]
+script = ExtResource("1_dkg3q")
+name = "Bread"
+description = "Bread."
+worth = 150
+price = 5000
+texture = ExtResource("2_udqe3")
+UnlockAppliance = 1
+metadata/_custom_type_script = "uid://d0sv1255s7gdt"

@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://gebcxrsd8enk"]
+
+[ext_resource type="Script" uid="uid://gpq1mjfry5kx" path="res://Scripts/Game.cs" id="1_gl6un"]
+[ext_resource type="PackedScene" uid="uid://bwnjlqr2bb36d" path="res://Scenes/Appliance.tscn" id="1_iukft"]
+[ext_resource type="Resource" uid="uid://b28c0hat1lb6y" path="res://MoneyMakers/egg.tres" id="2_b2bpf"]
+[ext_resource type="Resource" uid="uid://c24c5ee1glq5p" path="res://MoneyMakers/rice.tres" id="3_7lihs"]
+[ext_resource type="PackedScene" uid="uid://cviaibresk38y" path="res://Scenes/UI.tscn" id="3_kldst"]
+[ext_resource type="AudioStream" uid="uid://lvofn3lhr8vf" path="res://sfx/successfulBuy.wav" id="4_2irst"]
+[ext_resource type="Resource" uid="uid://bljces1ao5104" path="res://MoneyMakers/pancake.tres" id="4_71axn"]
+[ext_resource type="AudioStream" uid="uid://c6650vpxekgv3" path="res://sfx/unsuccessfulBuy.wav" id="5_2irst"]
+[ext_resource type="Resource" uid="uid://4r0jc2j76pil" path="res://MoneyMakers/pie.tres" id="5_4q8tf"]
+[ext_resource type="AudioStream" uid="uid://vnupgsl13e0r" path="res://sfx/tweaking.wav" id="5_wxwew"]
+[ext_resource type="Resource" uid="uid://budl13j1u3f8t" path="res://MoneyMakers/bread.tres" id="6_alh3a"]
+[ext_resource type="Material" uid="uid://chahm8vu3r7gs" path="res://moneymakerparticle.tres" id="7_dahhg"]
+[ext_resource type="Resource" uid="uid://d11x5tw3ua2aa" path="res://MoneyMakers/cookie.tres" id="7_x3xnh"]
+[ext_resource type="Resource" uid="uid://bcx1p0usp1fom" path="res://MoneyMakers/water.tres" id="8_8r6kd"]
+[ext_resource type="Material" uid="uid://d1uovn43cdwro" path="res://glitchmaterial.tres" id="9_3so38"]
+[ext_resource type="AudioStream" uid="uid://dcfe6ikfdmgwc" path="res://mus/bgm.mp3" id="9_bf53h"]
+[ext_resource type="Material" uid="uid://8ackmiudh6sr" path="res://vignettematerial.tres" id="9_dahhg"]
+[ext_resource type="Material" uid="uid://ci0jgwn7qimb2" path="res://opaquematerial.tres" id="11_3cx6b"]
+[ext_resource type="Texture2D" uid="uid://dxmdpsvki4qkg" path="res://gfx/dundun.png" id="16_8r6kd"]
+
+[sub_resource type="Environment" id="Environment_b2bpf"]
+background_mode = 3
+ambient_light_source = 1
+reflected_light_source = 1
+glow_enabled = true
+glow_levels/1 = 1.0
+glow_levels/2 = 1.0
+glow_levels/3 = 1.0
+glow_levels/4 = 1.0
+glow_bloom = 0.5
+glow_hdr_threshold = 0.1
+adjustment_enabled = true
+
+[node name="Game" type="Node2D" unique_id=1701965057 node_paths=PackedStringArray("ui", "audioStreamPlayer", "musicPlayer", "shaderRect", "dunDunSprite")]
+script = ExtResource("1_gl6un")
+moneyMakers = Array[Object]([ExtResource("2_b2bpf"), ExtResource("3_7lihs"), ExtResource("4_71axn"), ExtResource("5_4q8tf"), ExtResource("6_alh3a"), ExtResource("7_x3xnh"), ExtResource("8_8r6kd")])
+monologue = Array[String](["Was it worth it?", "Was it worth all the pain you caused the world?", "The money.", "Was it worth your dignity?", "You could have spared Earth", "if you had simply used regular cooking equipment.", "But no.", "YOU had to go the \"extra mile\".", "At the expense of Earth and all who inhabit it.", "I hope you regret your decision", "as much as we regret your decision.", "It's over now.", "The world is destroyed.", "There is nothing left for you to take.", "This is the end", "for the entire world.", "Enjoy the void."])
+ui = NodePath("CanvasLayer/UI")
+audioStreamPlayer = NodePath("BuySounds")
+musicPlayer = NodePath("Music")
+tweakSound = ExtResource("5_wxwew")
+acceptSound = ExtResource("4_2irst")
+bwompSound = ExtResource("5_2irst")
+moneyMakerParticleMat = ExtResource("7_dahhg")
+shaderRect = NodePath("CanvasLayer2/ColorRect")
+vignetteMaterial = ExtResource("9_dahhg")
+glitchMaterial = ExtResource("9_3so38")
+opaqueMaterial = ExtResource("11_3cx6b")
+dunDunSprite = NodePath("Dundun")
+dunDunRotationSpeed = 0.1
+
+[node name="Appliance" parent="." unique_id=930153669 instance=ExtResource("1_iukft")]
+scale = Vector2(1.5, 1.5)
+
+[node name="Dundun" type="Sprite2D" parent="." unique_id=1722940733]
+modulate = Color(1, 1, 1, 0.15686275)
+show_behind_parent = true
+scale = Vector2(4.1777344, 4.1777344)
+texture = ExtResource("16_8r6kd")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=765897043]
+environment = SubResource("Environment_b2bpf")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1542251032]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=183911882]
+material = ExtResource("9_dahhg")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1148190150]
+layer = 0
+
+[node name="UI" parent="CanvasLayer" unique_id=1399001266 instance=ExtResource("3_kldst")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1638803736]
+
+[node name="BuySounds" type="AudioStreamPlayer2D" parent="." unique_id=2003033135]
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=267752963]
+stream = ExtResource("9_bf53h")
+volume_db = -3.0
+autoplay = true

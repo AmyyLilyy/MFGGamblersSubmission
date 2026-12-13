@@ -1,0 +1,6 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ci0jgwn7qimb2"]
+
+[ext_resource type="Shader" uid="uid://diw5cffoe701w" path="res://Scenes/Components/Opaque.gdshader" id="1_fwwbk"]
+
+[resource]
+shader = ExtResource("1_fwwbk")

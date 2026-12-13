@@ -1,0 +1,1 @@
+The Tiny5 font was created by The Tiny5 Project Authors. The repository for this font is located at https://github.com/Gissio/font_Tiny5 as of 9 December 2026. This font is distributed under the OFL-1.1 license. This font was in no way created by me (AmyyLilyy), and exclusive credit for this fonts creation goes to The Tiny5 Project Authors. Please check out their work!

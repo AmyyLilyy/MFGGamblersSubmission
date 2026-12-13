@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d1uovn43cdwro"]
+
+[ext_resource type="Shader" uid="uid://shmi4c8p31ts" path="res://Scenes/Glitch.gdshader" id="1_sdkk2"]
+
+[resource]
+shader = ExtResource("1_sdkk2")
+shader_parameter/shake_power = 0.03
+shader_parameter/shake_rate = 1.0
+shader_parameter/shake_speed = 5.0
+shader_parameter/shake_block_size = 30.5
+shader_parameter/shake_color_rate = 0.01

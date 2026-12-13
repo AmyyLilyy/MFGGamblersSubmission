@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bwnjlqr2bb36d"]
+
+[ext_resource type="Texture2D" uid="uid://ic87oyt56jpw" path="res://gfx/pan.png" id="1_8qfso"]
+[ext_resource type="Script" uid="uid://0ec7l3d7ks8w" path="res://Scripts/ApplianceComponent.cs" id="2_y1edl"]
+[ext_resource type="Texture2D" uid="uid://crrh8g72sjq5n" path="res://gfx/oven.png" id="3_8jj3k"]
+[ext_resource type="Texture2D" uid="uid://dfe26j2n3w7o6" path="res://gfx/bakingmachine.png" id="4_6ghrg"]
+[ext_resource type="AudioStream" uid="uid://b1ntpvdhedpms" path="res://sfx/ding.wav" id="4_8jj3k"]
+[ext_resource type="Texture2D" uid="uid://iribyvp4p5th" path="res://gfx/coalpowerplant.png" id="5_5gh3m"]
+[ext_resource type="Texture2D" uid="uid://buy870mu36x50" path="res://gfx/pacificwaterplant.png" id="6_r8f1u"]
+[ext_resource type="Texture2D" uid="uid://dewt38p67ikoy" path="res://gfx/earthcore.png" id="7_ny6we"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m1hq2"]
+size = Vector2(16, 16)
+
+[node name="Appliance" type="Node2D" unique_id=930153669]
+rotation = -1.5707964
+
+[node name="ApplianceComponent" type="Node2D" parent="." unique_id=1879297016 node_paths=PackedStringArray("texture", "body", "comboStreamPlayer", "comboTimer")]
+script = ExtResource("2_y1edl")
+upgradePrices = Array[int]([1000, 10000, 100000, 10000000, 1000000000])
+applianceTextures = Array[Texture2D]([ExtResource("1_8qfso"), ExtResource("3_8jj3k"), ExtResource("4_6ghrg"), ExtResource("5_5gh3m"), ExtResource("6_r8f1u"), ExtResource("7_ny6we")])
+applianceDescriptions = Array[String](["A simple pan. Perfect for simple recipes!", "An oven with a stove on top. Can cook more recipes!", "An advanced machine specifically designed to cook whatever food it's given. Emits a small amount of carbon dioxide.", "A coal power plant specifically made to power your cooking. Emits a large amount of carbon dioxide.", "Steal the water from the pacific ocean to power your cooking.", "Use the Earth's core to cook your food efficiently. Try not to destroy the world while you're at it."])
+texture = NodePath("../ApplianceTexture")
+rotationSpeed = 0.125
+body = NodePath("../StaticBody2D")
+comboStreamPlayer = NodePath("../ComboSoundPlayer")
+comboTimer = NodePath("../ComboTimer")
+metadata/_custom_type_script = "uid://0ec7l3d7ks8w"
+
+[node name="ApplianceTexture" type="Sprite2D" parent="." unique_id=376525882]
+modulate = Color(1.353256, 1.353256, 1.353256, 1)
+texture = ExtResource("1_8qfso")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=865906426]
+input_pickable = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1492973331]
+position = Vector2(-7.1525574e-07, -4.371142e-08)
+scale = Vector2(4, 4)
+shape = SubResource("RectangleShape2D_m1hq2")
+
+[node name="ComboTimer" type="Timer" parent="." unique_id=1685915249]
+
+[node name="ComboSoundPlayer" type="AudioStreamPlayer2D" parent="." unique_id=652174231]
+stream = ExtResource("4_8jj3k")

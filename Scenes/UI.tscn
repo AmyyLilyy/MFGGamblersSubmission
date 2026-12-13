@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://cviaibresk38y"]
+
+[ext_resource type="Theme" uid="uid://fuwhyelfh7pl" path="res://theme/game_theme.tres" id="1_dewlx"]
+[ext_resource type="Script" uid="uid://bd0nhj3th0s7q" path="res://Scripts/GameUI.cs" id="1_nxvpl"]
+[ext_resource type="Script" uid="uid://cp4fbx7ln4d4j" path="res://Scripts/MoneyTracker.cs" id="1_w371h"]
+[ext_resource type="Texture2D" uid="uid://hdo8r7apdb5w" path="res://gfx/upgrade.png" id="4_48q88"]
+[ext_resource type="Script" uid="uid://b8ttduqxbpjpe" path="res://Scripts/CommentaryTextComponent.cs" id="4_hfhsn"]
+[ext_resource type="Script" uid="uid://blruek7dppnsk" path="res://Scripts/ApplianceUpgradeButton.cs" id="4_qwshj"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_m1hq2"]
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_nxvpl"]
+outline_size = 6
+outline_color = Color(0, 0, 0, 1)
+
+[node name="UI" type="Control" unique_id=1399001266 node_paths=PackedStringArray("moneyTracker", "makerButtonContainer", "commentaryTextComponent", "applianceUpgradeButton")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = ExtResource("1_dewlx")
+script = ExtResource("1_nxvpl")
+moneyTracker = NodePath("MoneyTracker")
+makerButtonContainer = NodePath("ScrollContainer/VBoxContainer")
+commentaryTextComponent = NodePath("Commentary/CommentaryTextComponent")
+applianceUpgradeButton = NodePath("ScrollContainer/VBoxContainer/ApplianceUpgradeButton")
+
+[node name="MoneyTracker" type="Label" parent="." unique_id=863030724]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -108.0
+offset_right = 108.0
+offset_bottom = 38.0
+grow_horizontal = 2
+offset_transform_enabled = true
+text = "MONEY"
+label_settings = SubResource("LabelSettings_m1hq2")
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("1_w371h")
+
+[node name="Commentary" type="Label" parent="." unique_id=24826592]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -202.0
+offset_top = -18.0
+offset_right = 202.0
+grow_horizontal = 2
+grow_vertical = 0
+label_settings = SubResource("LabelSettings_nxvpl")
+horizontal_alignment = 1
+
+[node name="CommentaryTextComponent" type="Node" parent="Commentary" unique_id=1176317384 node_paths=PackedStringArray("commentaryLabel")]
+script = ExtResource("4_hfhsn")
+commentaryLabel = NodePath("..")
+metadata/_custom_type_script = "uid://b8ttduqxbpjpe"
+
+[node name="Timer" type="Timer" parent="Commentary" unique_id=1828394886]
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1649666929]
+clip_contents = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -96.0
+offset_bottom = 232.0
+grow_horizontal = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=979695995]
+clip_contents = true
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-4, 4)
+offset_transform_visual_only = false
+
+[node name="ApplianceUpgradeButton" type="Button" parent="ScrollContainer/VBoxContainer" unique_id=1204286472]
+custom_minimum_size = Vector2(96, 32)
+layout_mode = 2
+size_flags_horizontal = 8
+icon = ExtResource("4_48q88")
+expand_icon = true
+script = ExtResource("4_qwshj")
+metadata/_custom_type_script = "uid://blruek7dppnsk"

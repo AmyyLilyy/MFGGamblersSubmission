@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MoneyMaker" format=3 uid="uid://b28c0hat1lb6y"]
+
+[ext_resource type="Script" uid="uid://d0sv1255s7gdt" path="res://Scripts/MoneyMaker.cs" id="1_ondvp"]
+[ext_resource type="Texture2D" uid="uid://cyvepjw35ppbp" path="res://gfx/egg.png" id="2_qypkj"]
+
+[resource]
+script = ExtResource("1_ondvp")
+name = "Egg"
+description = "The egg: an absolute classic!"
+worth = 1
+price = 1
+texture = ExtResource("2_qypkj")
+metadata/_custom_type_script = "uid://d0sv1255s7gdt"

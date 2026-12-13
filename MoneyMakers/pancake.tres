@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MoneyMaker" format=3 uid="uid://bljces1ao5104"]
+
+[ext_resource type="Script" uid="uid://d0sv1255s7gdt" path="res://Scripts/MoneyMaker.cs" id="1_bg5nu"]
+[ext_resource type="Texture2D" uid="uid://cp3tyn52qvmrd" path="res://gfx/pancake.png" id="2_sgxwr"]
+
+[resource]
+script = ExtResource("1_bg5nu")
+name = "Pancake"
+description = "Delicious pancakes!"
+worth = 15
+price = 500
+texture = ExtResource("2_sgxwr")
+metadata/_custom_type_script = "uid://d0sv1255s7gdt"

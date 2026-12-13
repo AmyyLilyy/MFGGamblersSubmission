@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://brpwutxfd0bpw"]
+
+[ext_resource type="Script" uid="uid://b8ttduqxbpjpe" path="res://Scripts/CommentaryTextComponent.cs" id="1_1hotp"]
+
+[node name="CommentaryTextComponent" type="Node" unique_id=796622173]
+script = ExtResource("1_1hotp")

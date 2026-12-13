@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://ftf4qeukvfb"]
+
+[ext_resource type="Script" uid="uid://c1nrc3ic8qhaa" path="res://Scripts/MoneyMakerButton.cs" id="1_06y4k"]
+[ext_resource type="Texture2D" uid="uid://hdo8r7apdb5w" path="res://gfx/upgrade.png" id="1_e6frp"]
+
+[node name="MoneyMakerButton" type="Button" unique_id=533759773]
+offset_right = 16.0
+offset_bottom = 16.0
+icon = ExtResource("1_e6frp")
+expand_icon = true
+script = ExtResource("1_06y4k")

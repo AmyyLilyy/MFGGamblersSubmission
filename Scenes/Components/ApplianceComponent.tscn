@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dorbkx6v41irg"]
+
+[ext_resource type="Script" uid="uid://0ec7l3d7ks8w" path="res://Scripts/ApplianceComponent.cs" id="1_gbg8p"]
+
+[node name="ApplianceComponent" type="Node2D" unique_id=27776061]
+script = ExtResource("1_gbg8p")
